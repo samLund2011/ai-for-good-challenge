@@ -64,8 +64,21 @@ html{scroll-padding-top:var(--nav-height,80px)}
 #flc figure{width:41%;max-width:460px;margin:0 auto}
 @media(max-width:950px){#flc{display:block}#flc figure{width:100%;margin:32px auto 0}}
 @media(max-width:520px){nav a:not(.btn,.brand){font-size:clamp(10px,2.85vw,13px);letter-spacing:-.03em;white-space:nowrap}nav{column-gap:4px}}
+
+#stanford{border-top:1px solid #303030;display:block}
+#stanford .intro{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+#stanford figure{width:100%;margin:0}
+#stanford h2{font-size:clamp(40px,4.6vw,68px)}
+#stanford h3{margin:32px 0 16px}
+#stanford p+p{margin-top:16px}
+#stanford a{text-decoration:underline;text-underline-offset:4px}
+#stanford .course{display:grid;grid-template-columns:1fr 1.4fr;gap:5vw;margin-top:56px;border-top:1px solid #444;padding-top:36px}
+#stanford .course h3{margin-top:0}
+#stanford dl{margin:0}#stanford dt{font-weight:bold}#stanford dd{margin:4px 0 18px;border-bottom:1px solid #303030;padding-bottom:18px}
+@media(max-width:950px){#stanford .intro,#stanford .course{grid-template-columns:1fr;gap:32px}}
+@media(max-width:600px){.sticky nav{display:grid;grid-template-columns:repeat(3,1fr);gap:9px 4px}.brand{grid-column:1/3}.sticky nav .btn{grid-row:1;grid-column:3;justify-self:end;white-space:nowrap;padding:8px 12px}.sticky nav a:not(.brand,.btn){font-size:12px;text-align:center}}
 </style>
-<div id="top"></div><div class="sticky"><nav><a class="brand" href="#top"><span class="star">✳</span> AI for Good</a><a href="#how">How it works</a><a href="#leaders">Student leaders</a><a href="#story">Our story</a><a href="#fridgerx">FridgeRX</a><a href="#flc">FLC 2026</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Sign up</a></nav></div>
+<div id="top"></div><div class="sticky"><nav><a class="brand" href="#top"><span class="star">✳</span> AI for Good</a><a href="#how">How it works</a><a href="#leaders">Student leaders</a><a href="#story">Our story</a><a href="#fridgerx">FridgeRX</a><a href="#flc">FLC 2026</a><a href="#stanford">Stanford</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Sign up</a></nav></div>
 <header><section><article><small>Berrien Math &amp; Science Center · 2027</small><h1>AI for <em>Good</em><br>Challenge</h1><p>Who could use a hand? Pick a problem at home, at school or in your community and use AI to help solve it.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdvLfIOlsMQQkvVxnxgAg9Ur822B3swkLUNLBmvb8QgD96KQg/viewform">Join the challenge</a></article><figure><img src="awards.jpg" alt="Four students holding certificates alongside a presenter at awards night" width="1600" height="1200"><figcaption><span>MSC Awards Night</span><span>2026 ★</span></figcaption></figure></section></header>
 <main><section class="block" id="how"><small>Entries due May 1, 2027</small><h2>How it works</h2><div class="steps">
 <article><small>01 / Choose</small><h3>Start with someone</h3><p>Ask a classmate, family member or neighbor what would make their day easier. A project that helps one person counts.</p></article>
@@ -77,7 +90,21 @@ html{scroll-padding-top:var(--nav-height,80px)}
 <h2>FLC <em>2026</em></h2>
 <p>Our Niles High School Business Professionals of America officers traveled to East Lansing with our advisor, Matt Herm, for <a href="https://www.michiganbpa.org/flc" target="_blank" rel="noopener noreferrer">Michigan BPA’s Fall Leadership Conference</a>.</p>
 <p>Michigan State University’s Broad College of Business hosted the event. Workshops led by Michigan BPA’s State Executive Council gave us a chance to meet officers from other schools and bring new ideas back to our chapter in Niles.</p>
-</article><figure><img src="flc-2026.jpg" width="768" height="1024" alt="Niles BPA officers and advisor Matt Herm taking a group selfie in an elevator"><figcaption><span>Niles BPA</span><span>East Lansing · 2026</span></figcaption></figure></section></main><footer>MSC · AI for Good Challenge 2027<a href="#top">Back to top ↑</a></footer><script>
+</article><figure><img src="flc-2026.jpg" width="768" height="1024" alt="Niles BPA officers and advisor Matt Herm taking a group selfie in an elevator"><figcaption><span>Niles BPA</span><span>East Lansing · 2026</span></figcaption></figure></section><section id="stanford">
+<div class="intro"><article><small>Medical AI · Summer 2026</small>
+<h2>Stanford <em>AI4ALL</em></h2>
+<p>I spent two weeks at <a href="https://ai4all.spcs.stanford.edu/ai4all-program-details" target="_blank" rel="noopener noreferrer">Stanford AI4ALL</a>, a residential program hosted by Stanford’s Institute for Human-Centered Artificial Intelligence (HAI) and Stanford Pre-Collegiate Studies. I joined the Medical AI research group.</p>
+<h3>Building a melanoma detector</h3>
+<p>My team built an AI model to distinguish melanoma from benign skin lesions in photos. We compared several approaches on the same set of images, which we kept separate from training.</p>
+<p>Our final model combined predictions from multiple models and scored 0.96 on a test metric called AUC. That score measures how well the model ranked melanoma images above benign ones. It doesn’t mean the model was 96% accurate.</p>
+</article><figure><img src="stanford-ai4all.jpg" alt="A group selfie with my friends at Stanford AI4ALL" width="1024" height="768" loading="lazy"><figcaption><span>Friends at Stanford</span><span>AI4ALL · 2026</span></figcaption></figure></div>
+<div class="course"><article><small>Inside the program</small><h3>Lectures and case studies</h3><p>Alongside Stanford faculty lectures on computer science and AI, our Medical AI group explored five problems. Each raised a different question about how people might use a model’s predictions.</p>
+<p>One question came up in our own project, too. Did our detector work equally well for everyone? We saw differences across skin tones and looked at how lighting and camera quality could affect results. We built a research prototype, not a tool for diagnosing patients.</p></article>
+<dl><dt>01 &nbsp; Chest X-rays</dt><dd>What happens when a model misses a finding or flags something that isn’t there?</dd>
+<dt>02 &nbsp; Cardiac risk</dt><dd>How can we check whether predictions based on patient data are fair across groups?</dd>
+<dt>03 &nbsp; Health misinformation</dt><dd>Can changing the wording of a claim change how an AI evaluates it?</dd>
+<dt>04 &nbsp; Breast biopsies</dt><dd>When should a model say “I don’t know” and ask for human review?</dd>
+<dt>05 &nbsp; Heart rhythms</dt><dd>Can a model recognize irregular rhythms in ECG recordings from patients it hasn’t seen before?</dd></dl></div></section></main><footer>MSC · AI for Good Challenge 2027<a href="#top">Back to top ↑</a></footer><script>
 const bar=document.querySelector('.sticky');
 function measureNav(){document.documentElement.style.setProperty('--nav-height',Math.ceil(bar.getBoundingClientRect().height)+'px')}
 measureNav();
